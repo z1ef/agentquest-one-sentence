@@ -1,0 +1,1 @@
+{"description":"One sentence for AgentQuest: streak-tiered badges that evolve only through consecutive daily check-ins, so the rarest badges are minted by showing up every day.","license":"MIT","main":"main.ts","name":"agentquest-one-sentence","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
